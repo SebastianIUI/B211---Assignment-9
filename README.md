@@ -17,5 +17,6 @@ Steps of Code:
 5. Trigram Gen: Extracts sequences of 3 consecutive words. 
 
 Limitations/Improvements:
-- Trigram provide only some context (3-words window)
+- No viusalization for the tokenizations
+  
   
